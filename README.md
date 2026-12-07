@@ -15,8 +15,9 @@ Standard random train/test splits often make air-quality models look far stronge
 ## Workflow & Visual Overview
 
 ### End-to-End Pipeline
+<p align="center">
 <img src="assets/workflow.png" alt="Research Workflow" width="300">
-
+</p>
 1. **Configure & Seed (`SMOKE_TEST`, `N_TREES`, `GAP_TREES`, `ALPHA`):** Set fast check parameters (`SMOKE_TEST <- TRUE`) or full experiment settings (`SMOKE_TEST <- FALSE`).
 2. **Partition Data by Protocol:** Evaluate models under `random`, `day_blocked`, `chronological`, `road_blocked`, and `sensor_blocked` splits.
 3. **Fit & Benchmark Models:** Compare `RF-direct` and `RF-residual` against `BAQS-only`, `Static-mean`, and `Linear` baselines.
