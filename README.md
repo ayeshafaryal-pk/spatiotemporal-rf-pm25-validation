@@ -1,4 +1,5 @@
 # Spatiotemporal Validation & Conformal Calibration for PM2.5 Modeling
+
 A reproducible R research workflow examining how cross-validation design, residual target modeling (`PM25 - PM25_BAQS`), and split-conformal calibration behave under temporal, spatial, and sensor distribution shifts.
 ---
 ## Why This Project Exists
