@@ -15,7 +15,7 @@ This project tests:
 
 ### End-to-End Pipeline
 <p align="center">
-<img src="assets/workflow.png" alt="Research Workflow" width="300">
+<img src="workflow/workflow.png" alt="Research Workflow" width="300">
 </p>  
 
 ## Dependencies & Environment
